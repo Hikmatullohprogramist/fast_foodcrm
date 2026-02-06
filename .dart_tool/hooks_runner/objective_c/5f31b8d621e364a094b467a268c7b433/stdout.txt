@@ -1,0 +1,58 @@
+Running `(cd /Users/yrtillo/.pub-cache/hosted/pub.dev/objective_c-9.2.5/; TMPDIR=/var/folders/zq/xchjw9pn3gq75lwm860wy0_00000gn/T/ PATH=/Users/yrtillo/development/flutter/bin:/usr/local/opt/openjdk/bin:/Users/yrtillo/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/pmk/env/global/bin:/Library/Apple/usr/bin:/Users/yrtillo/development/flutter/bin/:/Users/yrtillo/development/flutter/bin:/usr/local/opt/openjdk/bin:/Users/yrtillo/.local/bin:/Users/yrtillo/.shorebird/bin:/Users/yrtillo/.pub-cache/bin:/Users/yrtillo/Library/Android/sdk/platform-tools:/Users/yrtillo/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand:/Users/yrtillo/.shorebird/bin:/Users/yrtillo/.pub-cache/bin:/Users/yrtillo/Library/Android/sdk/platform-tools HOME=/Users/yrtillo /Users/yrtillo/development/flutter/bin/cache/dart-sdk/bin/dart --packages=/Users/yrtillo/apps/fast_foodcrm/.dart_tool/package_config.json /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/objective_c/5f31b8d621e364a094b467a268c7b433/hook.dill --config=/Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/objective_c/5f31b8d621e364a094b467a268c7b433/input.json )`.
+INFO: 2026-01-31 20:17:14.786695: Running `/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --version`.
+
+INFO: 2026-01-31 20:17:14.799292: Running `/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --version`.
+
+INFO: 2026-01-31 20:17:14.809658: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target x86_64-apple-darwin -mmacos-version-min=13 -c /Users/yrtillo/.pub-cache/hosted/pub.dev/objective_c-9.2.5/src/objective_c.c -fpic -I src -o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c.c.o
+
+art_api_dl.c.o
+
+INFO: 2026-01-31 20:17:14.809752: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target x86_64-apple-darwin -mmacos-version-min=13 -c /Users/yrtillo/.pub-cache/hosted/pub.dev/objective_c-9.2.5/test/util.c -fpic -I src -o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/test/util.c.o
+
+INFO: 2026-01-31 20:17:14.809914: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target x86_64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/yrtillo/.pub-cache/hosted/pub.dev/objective_c-9.2.5/src/objective_c.m -fpic -I src -o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c.m.o
+
+ream_adapter.m.o
+
+INFO: 2026-01-31 20:17:14.810054: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target x86_64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/yrtillo/.pub-cache/hosted/pub.dev/objective_c-9.2.5/src/ns_number.m -fpic -I src -o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/ns_number.m.o
+
+INFO: 2026-01-31 20:17:14.810125: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target x86_64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/yrtillo/.pub-cache/hosted/pub.dev/objective_c-9.2.5/src/protocol.m -fpic -I src -o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/protocol.m.o
+
+INFO: 2026-01-31 20:17:14.810199: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target x86_64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/yrtillo/.pub-cache/hosted/pub.dev/objective_c-9.2.5/src/objective_c_bindings_generated.m -fpic -I src -o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-01-31 20:17:14.873951: 
+INFO: 2026-01-31 20:17:14.874042: 
+INFO: 2026-01-31 20:17:14.874069: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c.c.o
+
+INFO: 2026-01-31 20:17:14.875266: 
+INFO: 2026-01-31 20:17:14.875284: 
+INFO: 2026-01-31 20:17:14.875295: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-01-31 20:17:14.882127: 
+INFO: 2026-01-31 20:17:14.882139: 
+
+odcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/observer.m.o
+
+INFO: 2026-01-31 20:17:14.882148: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/test/util.c.o
+
+INFO: 2026-01-31 20:17:14.882241: 
+INFO: 2026-01-31 20:17:14.882253: 
+INFO: 2026-01-31 20:17:14.882263: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/protocol.m.o
+
+INFO: 2026-01-31 20:17:15.077803: 
+INFO: 2026-01-31 20:17:15.077836: 
+INFO: 2026-01-31 20:17:15.077847: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/ns_number.m.o
+
+INFO: 2026-01-31 20:17:15.085416: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c.m.o
+
+s_runner/shared/objective_c/build/5f31b8d621/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-01-31 20:17:15.090687: 
+INFO: 2026-01-31 20:17:15.090712: 
+INFO: 2026-01-31 20:17:15.090719: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-01-31 20:17:15.090978: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -shared -Wl,-encryptable -undefined dynamic_lookup -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target x86_64-apple-darwin -mmacos-version-min=13 /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/include/dart_api_dl.c.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c.c.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/test/util.c.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/input_stream_adapter.m.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c.m.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/observer.m.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/ns_number.m.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/protocol.m.o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/obj/src/objective_c_bindings_generated.m.o -o /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/objective_c.dylib
+
+INFO: 2026-01-31 20:17:15.167102: 
+INFO: 2026-01-31 20:17:15.167150: 
+INFO: 2026-01-31 20:17:15.167158: Generated /Users/yrtillo/apps/fast_foodcrm/.dart_tool/hooks_runner/shared/objective_c/build/5f31b8d621/objective_c.dylib
+
