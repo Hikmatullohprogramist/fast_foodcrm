@@ -44,8 +44,8 @@ class _TouchKeyboardSheetState extends State<_TouchKeyboardSheet> {
     final height = widget.type == TouchKeyboardType.numeric
         ? media.size.height * 0.7
         : widget.type == TouchKeyboardType.alphanumeric
-            ? media.size.height * 0.62
-            : media.size.height * 0.52;
+        ? media.size.height * 0.62
+        : media.size.height * 0.52;
     return SafeArea(
       top: false,
       child: Container(
@@ -91,8 +91,8 @@ class _TouchKeyboardSheetState extends State<_TouchKeyboardSheet> {
               child: widget.type == TouchKeyboardType.numeric
                   ? _NumericPad(onKey: _handleKey)
                   : widget.type == TouchKeyboardType.alpha
-                      ? _AlphaPad(onKey: _handleKey)
-                      : _AlphaNumericPad(onKey: _handleKey),
+                  ? _AlphaPad(onKey: _handleKey)
+                  : _AlphaNumericPad(onKey: _handleKey),
             ),
           ],
         ),
@@ -127,10 +127,18 @@ class _NumericPad extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     const keys = [
-      '1', '2', '3',
-      '4', '5', '6',
-      '7', '8', '9',
-      '0', 'BACK', 'OK',
+      '1',
+      '2',
+      '3',
+      '4',
+      '5',
+      '6',
+      '7',
+      '8',
+      '9',
+      '0',
+      'BACK',
+      'OK',
     ];
     return GridView.builder(
       padding: EdgeInsets.zero,
@@ -145,21 +153,12 @@ class _NumericPad extends StatelessWidget {
       itemBuilder: (context, index) {
         final key = keys[index];
         if (key == 'BACK') {
-          return _KeyButton(
-            label: '⌫',
-            onTap: () => onKey('BACK'),
-          );
+          return _KeyButton(label: '⌫', onTap: () => onKey('BACK'));
         }
         if (key == 'OK') {
-          return _KeyButton(
-            label: 'OK',
-            onTap: () => Navigator.pop(context),
-          );
+          return _KeyButton(label: 'OK', onTap: () => Navigator.pop(context));
         }
-        return _KeyButton(
-          label: key,
-          onTap: () => onKey(key),
-        );
+        return _KeyButton(label: key, onTap: () => onKey(key));
       },
     );
   }
@@ -189,10 +188,7 @@ class _AlphaPad extends StatelessWidget {
                   Expanded(
                     child: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 2),
-                      child: _KeyButton(
-                        label: key,
-                        onTap: () => onKey(key),
-                      ),
+                      child: _KeyButton(label: key, onTap: () => onKey(key)),
                     ),
                   ),
               ],
@@ -202,17 +198,11 @@ class _AlphaPad extends StatelessWidget {
           children: [
             Expanded(
               flex: 2,
-              child: _KeyButton(
-                label: 'Space',
-                onTap: () => onKey('SPACE'),
-              ),
+              child: _KeyButton(label: 'Space', onTap: () => onKey('SPACE')),
             ),
             const SizedBox(width: 8),
             Expanded(
-              child: _KeyButton(
-                label: '⌫',
-                onTap: () => onKey('BACK'),
-              ),
+              child: _KeyButton(label: '⌫', onTap: () => onKey('BACK')),
             ),
           ],
         ),
@@ -246,10 +236,7 @@ class _AlphaNumericPad extends StatelessWidget {
                   Expanded(
                     child: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 2),
-                      child: _KeyButton(
-                        label: key,
-                        onTap: () => onKey(key),
-                      ),
+                      child: _KeyButton(label: key, onTap: () => onKey(key)),
                     ),
                   ),
               ],
@@ -258,52 +245,31 @@ class _AlphaNumericPad extends StatelessWidget {
         Row(
           children: [
             Expanded(
-              child: _KeyButton(
-                label: '+',
-                onTap: () => onKey('+'),
-              ),
+              child: _KeyButton(label: '+', onTap: () => onKey('+')),
             ),
             const SizedBox(width: 6),
             Expanded(
-              child: _KeyButton(
-                label: '-',
-                onTap: () => onKey('-'),
-              ),
+              child: _KeyButton(label: '-', onTap: () => onKey('-')),
             ),
             const SizedBox(width: 6),
             Expanded(
-              child: _KeyButton(
-                label: '/',
-                onTap: () => onKey('/'),
-              ),
+              child: _KeyButton(label: '/', onTap: () => onKey('/')),
             ),
             const SizedBox(width: 6),
             Expanded(
-              child: _KeyButton(
-                label: ':',
-                onTap: () => onKey(':'),
-              ),
+              child: _KeyButton(label: ':', onTap: () => onKey(':')),
             ),
             const SizedBox(width: 6),
             Expanded(
-              child: _KeyButton(
-                label: '.',
-                onTap: () => onKey('.'),
-              ),
+              child: _KeyButton(label: '.', onTap: () => onKey('.')),
             ),
             const SizedBox(width: 6),
             Expanded(
-              child: _KeyButton(
-                label: 'Space',
-                onTap: () => onKey('SPACE'),
-              ),
+              child: _KeyButton(label: 'Space', onTap: () => onKey('SPACE')),
             ),
             const SizedBox(width: 6),
             Expanded(
-              child: _KeyButton(
-                label: '⌫',
-                onTap: () => onKey('BACK'),
-              ),
+              child: _KeyButton(label: '⌫', onTap: () => onKey('BACK')),
             ),
           ],
         ),
